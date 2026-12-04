@@ -27,38 +27,7 @@
                 <h6 class="text-warning text-uppercase fw-bold">Hizmetlerimiz</h6>
                 <h2 class="fw-bold">Neler Yapıyoruz?</h2>
             </div>
-            <div class="row g-4">
-                <!-- Kart 1 -->
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4 text-center">
-                        <div class="icon-box mb-3 text-warning">
-                            <i class="fa-solid fa-wrench fa-3x"></i>
-                        </div>
-                        <h4 class="fw-bold">Arıza & Bakım</h4>
-                        <p class="text-muted">Sigorta arızaları, tesisat yenileme ve kısa devre sorunlarına anında müdahale ediyoruz.</p>
-                    </div>
-                </div>
-                <!-- Kart 2 -->
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4 text-center">
-                        <div class="icon-box mb-3 text-warning">
-                            <i class="fa-regular fa-lightbulb fa-3x"></i>
-                        </div>
-                        <h4 class="fw-bold">Aydınlatma Sistemleri</h4>
-                        <p class="text-muted">İç ve dış mekan LED aydınlatma, dekoratif avize ve mağaza ışıklandırma tasarımları.</p>
-                    </div>
-                </div>
-                <!-- Kart 3 -->
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm p-4 text-center">
-                        <div class="icon-box mb-3 text-warning">
-                            <i class="fa-solid fa-building-user fa-3x"></i>
-                        </div>
-                        <h4 class="fw-bold">Kurumsal Taahhüt</h4>
-                        <p class="text-muted">Bina, fabrika ve ofisler için proje çizimi, altyapı kurulumu ve periyodik kontrol hizmetleri.</p>
-                    </div>
-                </div>
-            </div>
+            @include('partials.hizmet-kartlari', ['hizmetler' => $hizmetler])
         </div>
     </section>
 @endsection

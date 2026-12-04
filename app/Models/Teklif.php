@@ -8,8 +8,6 @@ class Teklif extends Model
 {
     protected $table = 'teklifler';
 
-    public $timestamps = false;
-
     protected $fillable = [
         'ad_soyad',
         'telefon',
